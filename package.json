@@ -1,0 +1,15 @@
+{
+  "name": "compostela-website",
+  "version": "1.0.0",
+  "description": "Compostela Group LLC - Financial Technology Transformation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["fintech", "telecom", "compostela"],
+  "author": "Compostela Group LLC",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
